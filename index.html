@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    // Get query string parameter "q"
+    const params = new URLSearchParams(window.location.search);
+    const target = params.get("q");
+
+    if (target) {
+      window.location.href = target;
+    } else {
+      // Default redirect if no ?q= provided
+      window.location.href = "https://scintillating-biscotti-6c828c.netlify.app/";
+    }
+  </script>
+</head>
+<body>
+  <p>If you are not redirected, <a href="https://scintillating-biscotti-6c828c.netlify.app/">click here</a>.</p>
+</body>
+</html>
